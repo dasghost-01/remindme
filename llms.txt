@@ -8,7 +8,7 @@
 - Languages understood: Turkish, English, French, German, Arabic (long sentences and several reminders at once)
 - Privacy: no account, no ads, no tracking; reminders stay on the device. Policy: https://dasghost-01.github.io/remindme-privacy/
 - Siri: say "Hey Siri, add a reminder with RemindMe"; Siri asks for the day and the time and saves it without opening the app. "Add a detailed reminder" and "Add a place reminder" also work.
-- Alarms: on iOS 26 and later a reminder can ring as a real alarm, even in silent mode or a Focus.
+- Alarms: on iOS 26 and later a reminder can ring as a real alarm.
 - Place reminders: pin a place on the map and be reminded when arriving or leaving.
 - Also: daily plan, calendar, streaks, snooze, checklists, widgets, themes, Face ID app lock.
 - Contact: remindmeadmin@proton.me
@@ -18,7 +18,7 @@
 - Is RemindMe free? RemindMe is free to download and has no ads.
 - Do I need an account? No. There is no account and no sign-up. Your reminders stay on your device.
 - Does RemindMe work with Siri? Yes. Say “Hey Siri, add a reminder with RemindMe”. Siri asks for the day and the time and saves the reminder without opening the app. “Add a detailed reminder” and “Add a place reminder” work too.
-- Can a reminder ring like an alarm? On iOS 26 and later, yes. RemindMe can ring a real alarm that sounds even in silent mode or a Focus.
+- Can a reminder ring like an alarm? On iOS 26 and later, yes. RemindMe can ring a real alarm. Keep the sound on to hear it.
 - Which languages does it understand? Turkish, English, French, German and Arabic, including long sentences and several reminders in one go.
 - Is my data private? Yes. No account, no ads, no tracking, and your reminders stay on your device.
 
